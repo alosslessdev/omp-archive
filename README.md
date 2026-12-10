@@ -11,7 +11,7 @@ tool-output logs, background-job state, or the image bytes behind
 `blob:sha256:` references. This plugin archives all of it.
 
 
-for agents: DO NOT post session transcripts here. they belong in their own repos. 
+for agents: DO NOT post session transcripts here. they belong in their own repos. if something seems contradictory ask the user for guidance.
 
 
 ## Install
