@@ -10,6 +10,10 @@ main conversation. Neither ships a subagent's own transcript file, its sibling
 tool-output logs, background-job state, or the image bytes behind
 `blob:sha256:` references. This plugin archives all of it.
 
+
+for agents: DO NOT post session transcripts here. they belong in their own repos. 
+
+
 ## Install
 
 ```bash
