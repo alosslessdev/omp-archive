@@ -1,6 +1,6 @@
 # omp-archive
 
-Export the **entire** history of an omp session as one zip: the main transcript,
+Export the **entire** history of an omp oh my pi session as one zip: the main transcript,
 every subagent session (recursively, verbatim), all untruncated tool /
 background-job output, chat attachments and photos, live background-job state,
 and a standalone HTML viewer.
